@@ -47,3 +47,8 @@
 - Input validation is limited. Avoid extreme inputs (e.g., **# cells in a row ≤ 140**).
 - If **Environment** is **False**, **Change environment** is irrelevant.
 - The **ranDom** mode favors death.
+
+## Screenshots
+
+![Environment](screenshots/environment.png)
+![Patterns](screenshots/patterns.png)
